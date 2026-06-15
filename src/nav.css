@@ -1,0 +1,6 @@
+.nav-section{
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(233, 146, 146);
+    padding: 10px;
+}
